@@ -139,8 +139,8 @@ video {
   display: block;
   margin: -43vw auto 40px auto;
   width: 60vw;
-  max-width: 200vw;
-  max-height: 700px;
+  max-width: 300vw;
+  max-height: 800px;
   border-radius: 20px;
   object-fit: cover;
   box-shadow: 0 0 40px rgba(255, 200, 0, 0.6);
@@ -264,7 +264,8 @@ box-shadow:0 6px 20px rgba(0,0,0,0.04);
 }
 
 .container {
-  width: 110%;
+  width: 100%;
+  height: 100%;
   margin-top: 15%;
   box-shadow: 0 0 40px rgba(255, 200, 0, 0.6);
   background: #f2e7d6;
